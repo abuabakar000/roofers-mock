@@ -16,7 +16,7 @@ export default function CtaSection({ leadData: passedLeadData }: { leadData?: Le
           <Image 
             src="/cta-bg-new.png"
             fill
-            alt="Premium Electrical Systems"
+            alt="Premium Roofing Systems"
             className="object-cover object-center opacity-40 mix-blend-screen grayscale-[10%]"
           />
           {/* Gradients to keep the left text perfectly readable while revealing the image on the right */}

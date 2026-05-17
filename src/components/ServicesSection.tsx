@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { LeadData, getLeadData } from "@/data/leads";
 import { 
-  Zap, 
-  Cpu, 
-  Lightbulb, 
-  Wifi, 
-  Plug, 
-  Battery 
+  Shield, 
+  Home, 
+  Droplets, 
+  Wind, 
+  Sun, 
+  Wrench 
 } from "lucide-react";
 
 export default function ServicesSection({ leadData: passedLeadData }: { leadData?: LeadData }) {
@@ -15,34 +15,34 @@ export default function ServicesSection({ leadData: passedLeadData }: { leadData
   
   const services = [
     {
-      title: leadData.services?.[0]?.title || "Electrical Repair",
-      desc: leadData.services?.[0]?.desc || "Faulty wiring or flickering lights? We diagnose and fix electrical issues with master-level precision.",
-      icon: <Zap strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[0]?.title || "Roof Repair & Leak Fixes",
+      desc: leadData.services?.[0]?.desc || "Active leak or missing shingles? We diagnose and fix roofing issues with master-level precision.",
+      icon: <Shield strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[1]?.title || "Panel Upgrades",
-      desc: leadData.services?.[1]?.desc || "Modernize your home's electrical infrastructure for increased safety and capacity.",
-      icon: <Cpu strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[1]?.title || "Roof Replacement",
+      desc: leadData.services?.[1]?.desc || "Modernize your home's exterior with premium, durable roofing materials and flawless installation.",
+      icon: <Home strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[2]?.title || "Lighting Design",
-      desc: leadData.services?.[2]?.desc || "Custom indoor and outdoor lighting solutions to enhance your home's beauty and security.",
-      icon: <Lightbulb strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[2]?.title || "Gutter Systems",
+      desc: leadData.services?.[2]?.desc || "Custom gutters and downspouts to protect your home's foundation and manage water run-off.",
+      icon: <Droplets strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[3]?.title || "Smart Home Setup",
-      desc: leadData.services?.[3]?.desc || "Seamlessly integrate smart switches, thermostats, and security systems for total control.",
-      icon: <Wifi strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[3]?.title || "Soffit & Fascia",
+      desc: leadData.services?.[3]?.desc || "Enhance your home's ventilation and roofline aesthetics with expert soffit and fascia solutions.",
+      icon: <Wind strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[4]?.title || "EV Charger Install",
-      desc: leadData.services?.[4]?.desc || "Professional installation of level 2 electric vehicle charging stations in your garage.",
-      icon: <Plug strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[4]?.title || "Skylight Installation",
+      desc: leadData.services?.[4]?.desc || "Bring natural light into your living spaces with premium, completely leak-proof skylights.",
+      icon: <Sun strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     },
     {
-      title: leadData.services?.[5]?.title || "Generator Services",
-      desc: leadData.services?.[5]?.desc || "Never be without power. We install and maintain reliable backup generator systems.",
-      icon: <Battery strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
+      title: leadData.services?.[5]?.title || "Emergency Tarping",
+      desc: leadData.services?.[5]?.desc || "Rapid response following storm damage to prevent water intrusion and protect your assets.",
+      icon: <Wrench strokeWidth={1.5} style={{ color: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`w-8 h-8 ${leadData.slug === "default" ? "text-amber-500" : ""} transition-transform duration-500 group-hover:scale-110`} />
     }
   ];
   return (

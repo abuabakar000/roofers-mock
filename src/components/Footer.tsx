@@ -64,14 +64,14 @@ export default function Footer({ leadData: passedLeadData }: { leadData?: LeadDa
               <span style={{ backgroundColor: leadData.slug === "default" ? "" : leadData.primaryColor }} className={`absolute -bottom-2 left-0 w-6 h-[2px] ${leadData.slug === "default" ? "bg-amber-500" : ""}`}></span>
             </h4>
             <div className="flex flex-col gap-3 mt-2">
-              <span className="text-zinc-400 text-[14px] font-light">Electrical Repair</span>
-              <span className="text-zinc-400 text-[14px] font-light">Panel Upgrades</span>
-              <span className="text-zinc-400 text-[14px] font-light">Lighting Design</span>
-              <span className="text-zinc-400 text-[14px] font-light">Smart Home Setup</span>
-              <span className="text-zinc-400 text-[14px] font-light">EV Charger Install</span>
-              <span className="text-zinc-400 text-[14px] font-light">Generator Service</span>
-              <span className="text-zinc-400 text-[14px] font-light">Surge Protection</span>
-              <span className="text-zinc-400 text-[14px] font-light">Commercial Service</span>
+              <span className="text-zinc-400 text-[14px] font-light">Roof Repair</span>
+              <span className="text-zinc-400 text-[14px] font-light">Roof Replacement</span>
+              <span className="text-zinc-400 text-[14px] font-light">Gutter Systems</span>
+              <span className="text-zinc-400 text-[14px] font-light">Soffit & Fascia</span>
+              <span className="text-zinc-400 text-[14px] font-light">Skylight Install</span>
+              <span className="text-zinc-400 text-[14px] font-light">Emergency Tarping</span>
+              <span className="text-zinc-400 text-[14px] font-light">Roof Inspections</span>
+              <span className="text-zinc-400 text-[14px] font-light">Commercial Roofing</span>
             </div>
           </div>
 

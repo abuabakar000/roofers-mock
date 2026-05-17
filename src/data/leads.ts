@@ -31,15 +31,15 @@ export interface LeadData {
 
 export const defaultLead: LeadData = {
   slug: "default",
-  title: "ProElectric",
+  title: "ProRoofing",
   logo: "/logo.png",
-  primaryColor: "#0ea5e9", // Electric Blue
+  primaryColor: "#f97316", // Copper Orange
   phone: "(306) 555-0123",
   address: "Your City, State & Surrounding Areas",
-  email: "service@proelectric.com",
-  heroHeading: "Master Electrical Solutions for Your Home",
-  highlightWord: "Electrical",
-  heroSubtext: "Experience master-level electrical craftsmanship and rapid 24/7 response times. From emergency repairs to smart home installations, we provide the elite electrical solutions your home deserves.",
+  email: "service@proroofing.com",
+  heroHeading: "Elite Roofing & Exterior Craftsmanship",
+  highlightWord: "Roofing",
+  heroSubtext: "Experience master-level roofing craftsmanship and rapid response times. From minor leak repairs to complete roof replacements, we provide the elite protection and premium quality your home deserves.",
   trustRating: "4.9",
   customerCount: "500+",
   hours: {

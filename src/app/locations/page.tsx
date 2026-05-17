@@ -8,8 +8,8 @@ import { MapPin, Navigation, Building2, Home, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Service Areas & Locations | ProElectric",
-  description: "View our comprehensive electrical service areas. We provide premium residential and commercial electrical across the entire metropolitan region.",
+  title: "Service Areas & Locations | ProRoofing",
+  description: "View our comprehensive roofing service areas. We provide premium residential and commercial roofing across the entire metropolitan region.",
 };
 
 const locations = [
@@ -17,25 +17,25 @@ const locations = [
     name: "Metropolis Downtown",
     desc: "24/7 rapid response for high-rise commercial and luxury residential properties in the downtown core.",
     icon: <Building2 strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Commercial Electrical", "High-Rise Specialists", "Emergency Response"]
+    features: ["Commercial Roofing", "Multi-Family Specialists", "Emergency Response"]
   },
   {
     name: "North Hills Estates",
-    desc: "Complete electrical installations, architectural lighting design, and premium panel upgrades.",
+    desc: "Complete roof installations, custom gutter system designs, and premium shingles replacement.",
     icon: <Home strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Luxury Lighting", "Custom Remodels", "Smart Home Tech"]
+    features: ["Premium Shingles", "Attic Ventilation", "Skylight Installs"]
   },
   {
     name: "Westside Valley",
-    desc: "Expert diagnostic services, EV charging station installations, and comprehensive home audits.",
+    desc: "Expert roof inspections, minor leak detection, and complete moss removal/preventative treatments.",
     icon: <Navigation strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["EV Charging", "Panel Service", "Routine Maintenance"]
+    features: ["Leak Detection", "Moss Removal", "Routine Maintenance"]
   },
   {
     name: "Southpoint County",
-    desc: "Advanced backup power solutions, generator maintenance, and reliable local electrical systems.",
+    desc: "Advanced wind/hail storm restoration, emergency tarping, and complete exterior protection systems.",
     icon: <MapPin strokeWidth={1.5} className="w-6 h-6 text-amber-500" />,
-    features: ["Generator Service", "Surge Protection", "Grid Maintenance"]
+    features: ["Storm Repair", "Emergency Tarping", "Gutter Protection"]
   }
 ];
 
@@ -72,7 +72,7 @@ export default function LocationsPage() {
           </h1>
           
           <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-            We bring our high-end, master electrical services directly to your doorstep across the entire metropolitan region and surrounding counties.
+            We bring our high-end, master roofing services directly to your doorstep across the entire metropolitan region and surrounding counties.
           </p>
         </div>
       </section>

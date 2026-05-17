@@ -7,118 +7,118 @@ import MapSection from "@/components/MapSection";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { 
-  Zap, 
-  Cpu, 
-  Lightbulb, 
-  Wifi, 
-  Plug, 
-  Battery,
-  CheckCircle2,
-  ShieldAlert,
+  Shield, 
+  Home, 
+  Droplets, 
+  Wind, 
+  Sun, 
+  Wrench,
   Activity,
+  Building2,
+  CheckCircle2,
   ArrowRight
 } from "lucide-react";
 
 export const metadata = {
-  title: "Premium Electrical Services | ProElectric",
-  description: "Explore our comprehensive range of high-end electrical services, from emergency repairs to full smart home integrations.",
+  title: "Premium Roofing Services | ProRoofing",
+  description: "Explore our comprehensive range of high-end roofing services, from emergency leak repairs to complete roof replacements.",
 };
 
 const detailedServices = [
   {
-    id: "electrical-repair",
-    title: "Electrical Repair & Diagnostics",
-    icon: <Zap strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Faulty wiring or flickering lights? We utilize advanced diagnostic tools to pinpoint and resolve electrical issues with master-level precision.",
+    id: "roof-repair",
+    title: "Roof Repair & Leak Fixes",
+    icon: <Shield strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Active leak or missing shingles? We utilize advanced inspection techniques to pinpoint and resolve roofing issues with master-level precision.",
     features: [
-      "Troubleshooting & diagnostics",
-      "Circuit breaker repairs",
-      "Wiring inspections",
-      "Emergency power restoration"
+      "Leak inspection & detection",
+      "Shingle & tile repairs",
+      "Wind & storm damage restoration",
+      "Emergency leak containment"
     ]
   },
   {
-    id: "panel-upgrades",
-    title: "Panel Upgrades & Maintenance",
-    icon: <Cpu strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Modernize your home's electrical infrastructure. We upgrade outdated panels to ensure your property can handle today's high-demand appliances.",
+    id: "roof-replacement",
+    title: "Complete Roof Replacement",
+    icon: <Home strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Modernize your home's exterior protection. We install premium, architectural shingles, metal roofs, and durable underlayments to ensure lasting weather resistance.",
     features: [
-      "200 Amp service upgrades",
-      "Sub-panel installations",
-      "Code compliance audits",
-      "Main breaker replacement"
+      "Architectural shingle installs",
+      "Standing seam metal roofing",
+      "Complete tear-off & deck prep",
+      "Lifetime material warranties"
     ]
   },
   {
-    id: "lighting-design",
-    title: "Custom Lighting Design",
-    icon: <Lightbulb strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Transform your living space with architectural lighting. From recessed LEDs to smart outdoor security lighting, we design for beauty and safety.",
+    id: "gutter-systems",
+    title: "Custom Gutter Systems",
+    icon: <Droplets strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Transform how your home handles rainfall. We design and install seamless gutters, leaf guards, and downspouts that route water safely away from your foundation.",
     features: [
-      "Indoor LED retrofitting",
-      "Landscape & security lighting",
-      "Smart dimmer integration",
-      "Chandelier & pendant hanging"
+      "Seamless aluminum gutters",
+      "High-flow downspout fitting",
+      "Premium leaf guard protection",
+      "Annual cleanings & tune-ups"
     ]
   },
   {
-    id: "smart-home",
-    title: "Smart Home Integration",
-    icon: <Wifi strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Take total control of your environment. We seamlessly integrate smart switches, thermostats, and security systems for a truly modern home.",
+    id: "soffit-fascia",
+    title: "Soffit & Fascia Services",
+    icon: <Wind strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Ensure proper attic ventilation and clean roofline aesthetics. We repair and replace rotten wood with premium, low-maintenance vinyl or aluminum wraps.",
     features: [
-      "Automated lighting control",
-      "Smart thermostat setup",
-      "Security camera wiring",
-      "Voice assistant integration"
+      "Attic ventilation optimization",
+      "Rotten wood replacement",
+      "Vinyl & aluminum fascia wraps",
+      "Insect & pest proofing"
     ]
   },
   {
-    id: "ev-charging",
-    title: "EV Charging Stations",
-    icon: <Plug strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Professional installation of Level 2 electric vehicle charging stations. We ensure your garage is ready for the future of transportation.",
+    id: "skylight-install",
+    title: "Skylight & Ventilation Install",
+    icon: <Sun strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Bring natural light and improved ventilation into your home. We install Energy Star certified, leak-proof skylights and solar attic vents.",
     features: [
-      "Tesla Wall Connector install",
-      "Universal Level 2 chargers",
-      "Load management systems",
-      "Permitting & inspection"
+      "Leak-free skylight fitting",
+      "Solar-powered attic fans",
+      "Velux certified installations",
+      "Bespoke architectural flashing"
     ]
   },
   {
-    id: "generator-services",
-    title: "Generator & Backup Power",
-    icon: <Battery strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Never be left in the dark. We install and maintain reliable backup generator systems and UPS solutions to keep your power flowing.",
+    id: "emergency-tarping",
+    title: "Emergency Tarping & Repair",
+    icon: <Wrench strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Rest easy during heavy storms. Our rapid response teams arrive quickly with high-durability tarps to temporarily secure active leaks and prevent property damage.",
     features: [
-      "Standby generator install",
-      "Transfer switch setup",
-      "Annual load testing",
-      "UPS system integration"
+      "24/7 rapid storm dispatch",
+      "Heavy-duty shrink wrap/tarps",
+      "Temporary framing & securing",
+      "Insurance claims assistance"
     ]
   },
   {
-    id: "surge-protection",
-    title: "Whole-Home Surge Protection",
-    icon: <ShieldAlert strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Protect your sensitive electronics from power spikes and grid fluctuations. Our surge protection systems guard your entire electrical network.",
-    features: [
-      "Main panel surge arrestors",
-      "Point-of-use protection",
-      "Grounding system audits",
-      "Equipment protection warranty"
-    ]
-  },
-  {
-    id: "commercial-electrical",
-    title: "Commercial Electrical Services",
+    id: "roof-inspection",
+    title: "Professional Roof Inspections",
     icon: <Activity strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
-    desc: "Providing robust electrical solutions for businesses. We handle complex wiring, commercial lighting, and industrial power distribution systems.",
+    desc: "Gain absolute certainty about your roof's lifespan and health. We conduct detailed multi-point inspections for homebuyers, insurance, and routine upkeep.",
     features: [
-      "Commercial build-outs",
-      "Preventative maintenance",
-      "Energy efficiency audits",
-      "Data & telecom wiring"
+      "Multi-point moisture audits",
+      "Drone aerial photography",
+      "Storm damage certifications",
+      "Detailed condition reports"
+    ]
+  },
+  {
+    id: "commercial-roofing",
+    title: "Commercial Roofing Solutions",
+    icon: <Building2 strokeWidth={1.5} className="w-8 h-8 text-amber-500" />,
+    desc: "Delivering robust, heavy-duty commercial roofing solutions for businesses. We handle flat roofs, TPO membranes, coating systems, and ongoing property maintenance.",
+    features: [
+      "TPO & EPDM flat roof installs",
+      "Elastomeric roof coatings",
+      "Scheduled commercial upkeep",
+      "Commercial leak prevention"
     ]
   }
 ];
@@ -135,7 +135,7 @@ export default function ServicesPage() {
           <Image 
             src="/services-hero-v3.webp"
             fill
-            alt="Luxury Electrical Services"
+            alt="Luxury Roofing Services"
             className="object-cover object-center opacity-30 mix-blend-overlay"
             priority
           />
@@ -151,12 +151,12 @@ export default function ServicesPage() {
           </div>
           
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-light text-white tracking-tighter leading-[1.05] mb-8">
-            Superior Solutions for <br className="hidden md:block" />
-            <span className="font-medium text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-500">Modern Power.</span>
+            Superior Protection for <br className="hidden md:block" />
+            <span className="font-medium text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-500">Your Home.</span>
           </h1>
           
           <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-            From emergency repairs to full architectural lighting systems, we deliver unparalleled craftsmanship and reliability across every facet of electrical work.
+            From emergency repairs to full architectural roof replacements, we deliver unparalleled craftsmanship and reliability across every facet of roofing work.
           </p>
         </div>
       </section>

@@ -6,8 +6,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Schedule Service | ProElectric",
-  description: "Contact us today to schedule your premium electrical service. We offer 24/7 emergency response and expert solutions.",
+  title: "Schedule Service | ProRoofing",
+  description: "Contact us today to schedule your premium roofing service. We offer 24/7 emergency response and expert solutions.",
 };
 
 export default function ContactPage() {
@@ -22,7 +22,7 @@ export default function ContactPage() {
           <Image 
             src="/contact-hero-v3.webp"
             fill
-            alt="Schedule Electrical Service"
+            alt="Schedule Roofing Service"
             className="object-cover object-center opacity-20 mix-blend-overlay"
             priority
           />
@@ -43,7 +43,7 @@ export default function ContactPage() {
           </h1>
           
           <p className="text-zinc-400 text-lg md:text-xl font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
-            Ready to experience the ProElectric difference? Contact us today to secure your priority appointment with our master technicians.
+            Ready to experience the ProRoofing difference? Contact us today to secure your priority appointment with our master technicians.
           </p>
         </div>
       </section>
@@ -84,8 +84,8 @@ export default function ContactPage() {
                   </div>
                   <div className="pt-1">
                     <p className="text-zinc-500 text-[11px] font-bold tracking-[0.15em] uppercase mb-1">Email Us</p>
-                    <a href="mailto:service@proelectric.com" className="text-white text-lg font-light tracking-wide hover:text-amber-500 transition-colors">
-                      service@proelectric.com
+                    <a href="mailto:service@proroofing.com" className="text-white text-lg font-light tracking-wide hover:text-amber-500 transition-colors">
+                      service@proroofing.com
                     </a>
                   </div>
                 </div>
@@ -98,7 +98,7 @@ export default function ContactPage() {
                   <div className="pt-1">
                     <p className="text-zinc-500 text-[11px] font-bold tracking-[0.15em] uppercase mb-1">Headquarters</p>
                     <p className="text-white text-lg font-light tracking-wide">
-                      1234 Elite Electrician Way<br />
+                      1234 Elite Roofing Way<br />
                       Suite 100, Metropolis
                     </p>
                   </div>
@@ -186,12 +186,12 @@ export default function ContactPage() {
                           className="w-full bg-zinc-950/50 border border-zinc-800 text-white rounded-xl px-5 py-4.5 focus:outline-none focus:border-amber-500/50 focus:ring-4 focus:ring-amber-500/5 transition-all font-light text-[15px] appearance-none cursor-pointer"
                         >
                                                     <option value="" className="bg-zinc-900">Select a service...</option>
-                          <option value="emergency" className="bg-zinc-900">24/7 Emergency Repair</option>
-                          <option value="repair" className="bg-zinc-900">Electrical Repair</option>
-                          <option value="panel" className="bg-zinc-900">Panel Upgrade</option>
-                          <option value="lighting" className="bg-zinc-900">Lighting Design</option>
-                          <option value="ev" className="bg-zinc-900">EV Charger Install</option>
-                          <option value="smart" className="bg-zinc-900">Smart Home Setup</option>
+                          <option value="emergency" className="bg-zinc-900">24/7 Emergency Tarping</option>
+                          <option value="repair" className="bg-zinc-900">Roof Repair & Leak Fixes</option>
+                          <option value="replacement" className="bg-zinc-900">Complete Roof Replacement</option>
+                          <option value="gutters" className="bg-zinc-900">Gutter Installation</option>
+                          <option value="skylight" className="bg-zinc-900">Skylight Install</option>
+                          <option value="soffit" className="bg-zinc-900">Soffit & Fascia Setup</option>
                           <option value="other" className="bg-zinc-900">Other / Not Sure</option>
                         </select>
                         <div className="absolute right-5 top-1/2 -translate-y-1/2 pointer-events-none text-zinc-600">
